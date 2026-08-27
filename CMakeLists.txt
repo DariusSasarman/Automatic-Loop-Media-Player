@@ -17,8 +17,12 @@ find_package(Qt6 REQUIRED COMPONENTS Multimedia Core Quick QuickControls2 Svg)
 
 qt_standard_project_setup(REQUIRES 6.8)
 
-qt_add_executable(automatic-loop-media-player
+qt_add_executable(mediaplayerexample
     main.cpp
+)
+
+set_target_properties(mediaplayerexample PROPERTIES
+    OUTPUT_NAME "automatic-loop-media-player"
 )
 
 qt_add_ios_ffmpeg_libraries(mediaplayerexample)
