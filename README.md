@@ -12,6 +12,7 @@ The application starts with a default video and keeps it playing continuously wh
 - Looping playback
 - Minimal desktop UI
 - Built with Qt 6 and CMake
+- Allows changing the video using a local source / online download link
 
 ## How does it look?
 
